@@ -95,6 +95,8 @@ Doc.show_details()
 Assist=Nurse("Grace",450000)
 Assist.show_details()
 Assist.assist_doctor()
+
+
         
         
 
